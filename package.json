@@ -1,1 +1,17 @@
-
+{
+  "name": "nivaran-ai",
+  "version": "1.0.0",
+  "description": "Grievance Root-Cause Intelligence and Repeat-Complaint Prevention Engine for PromptWars x DevLinkHub",
+  "main": "app.js",
+  "scripts": {
+    "test": "node tests.js"
+  },
+  "keywords": [
+    "grievance-intelligence",
+    "root-cause-analysis",
+    "repeat-complaint-prevention",
+    "gemini-ai",
+    "prompt-engineering"
+  ],
+  "license": "MIT"
+}
